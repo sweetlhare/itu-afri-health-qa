@@ -1,0 +1,25 @@
+# --- Competition data (download from Zindi, see data/README.md) ---
+data/*.csv
+data/*.xlsx
+
+# --- Model weights (multi-GB: base models from HF + trained LoRA adapters / matchers) ---
+models/
+
+# --- Heavy generated artifacts ---
+outputs/emb_*.npz        # cached question embeddings (~150 MB each)
+outputs/*.npz
+logs/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
